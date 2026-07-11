@@ -108,3 +108,5 @@ Fully automated AI newsletter: fetches from 24 RSS sources, ranks and generates 
 </p>
 
 <p align="center"><i>Open to remote Full Stack & AI Engineer opportunities worldwide.</i></p>
+
+<!-- profile -->
